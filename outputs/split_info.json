@@ -1,0 +1,11 @@
+{
+  "total_n": 569,
+  "total_malignant": 212,
+  "total_benign": 357,
+  "train_n": 455,
+  "train_malignant": 170,
+  "train_benign": 285,
+  "test_n": 114,
+  "test_malignant": 42,
+  "test_benign": 72
+}
